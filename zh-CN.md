@@ -1,5 +1,3 @@
-**Markdown has become very popular, even codeplex, github are in use.
-Markdown accustomed to the graphical user interface editor, MarkdownD use is very simple.**
 
 ![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1435027543/MarkdownD/c1.jpg)
 
@@ -11,18 +9,19 @@ Markdown accustomed to the graphical user interface editor, MarkdownD use is ver
 
 ![](http://res.cloudinary.com/dfzokzfi5/image/upload/v1435027543/MarkdownD/c5.jpg)
 
-**Features:**
-1. Support Standard Markdown / CommonMark and GFM (GitHub Flavored Markdown);
-2. Support Real-time Preview, Preformatted text/Code blocks/Tables insert, Code fold, Search replace, Multi-languages, L18n, HTML entities, Code syntax highlighting...;
-3. Markdown Extras : Support ToC (Table of Contents), Emoji, Task lists, @Links...;
-4. Support decode & fliter of the HTML tags & attributes;
-5. Support TeX (LaTeX expressions, Based on KaTeX), Flowchart and Sequence Diagram of Markdown extended syntax;
-6. Support import/drag/save file.
-7. Support auto save, auto restore file.
+**Markdown已经变得非常流行，甚至CodePlex上，github上都在使用。
+Markdown习惯了图形用户界面编辑器，MarkdownD使用非常简单。**
 
+**特性：**
+- 1. 支持标准的Markdown / CommonMark and GFM (GitHub Flavored Markdown);
+- 2. 支持实时预览，格式化，代码块，表格，代码折叠，查询替换，多语言，语法高亮等等特性...
+- 3. 支持Toc，Emoji, Task lists, @Links...;
+- 4. 支持Decode 及过滤
+- 5. 支持Tex (LaTex表达式，基于KaTex), 流程图和序列图
+- 6. 支持批量导入或者拖拽文件
+- 7. 支持自动保存及自动恢复
 
-**Plugins:**
-
+**插件：**
 -     1.Open File (Support importing files)
 -     2.Drag File (Support drag files)
 -     3.Save File (Support save files)
@@ -44,8 +43,7 @@ Markdown accustomed to the graphical user interface editor, MarkdownD use is ver
 -     19.[*]Search Replace (Editor support Search Replace)
 -     20.[*]TOCM (Using [TOCM], auto create ToC dropdown menu)
 
-
-** Note: [*] Need to buy in order to active and use **
+** 备注: [*] 需要购买才能激活使用 **
 
 FAQ: https://github.com/Romanysoft/MarkdownD/issues
 Email: app.romanysoft@gmail.com
