@@ -3,7 +3,7 @@
 
 Getting up and running with MarkdownD is quick and easy.  Follow the platform specific guides below.
 
-MarkdownD is lightweight and should run on most available hardware and platform versions. You can review the [System Requirements](/docs/supporting/requirements.md) to check if your computer configuration is supported.
+MarkdownD is lightweight and should run on most available hardware and platform versions. You can review the [System Requirements](https://github.com/Romanysoft/MarkdownD/wiki/Requirements) to check if your computer configuration is supported.
 
 ## Mac OS X
 
