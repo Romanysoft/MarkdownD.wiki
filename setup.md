@@ -7,7 +7,7 @@ MarkdownD is lightweight and should run on most available hardware and platform 
 
 ## Mac OS X
 
-1. [Download MarkdownD ](http://goo.gl/BD4Jj4) for Mac OS X.
+1. [Download MarkdownD ](http://www.filefactory.com/file/74tz406i9svp/MarkdownD-v3.1.0-darwin-x64.dmg) for Mac OS X.
 2. Double-click on the downloaded archive to expand the contents.
 3. Drag `MarkdownD.app` to the `Applications` folder, making it available in the `Launchpad`.
 4. Add MarkdownD to your Dock by right-clicking on the icon and choosing `Options`, `Keep in Dock`.
@@ -16,7 +16,7 @@ MarkdownD is lightweight and should run on most available hardware and platform 
 
 ## Linux
 
-1. Download MarkdownD for your distribution, [.32bit](http://goo.gl/0ktuYV) | [.64bit](http://goo.gl/kdi2Is)
+1. Download MarkdownD for your distribution, [.32bit](http://www.filefactory.com/file/6380p6uic00n/MarkdownD-v3.1.0-linux-ia32-install.tar.gz) | [.64bit](http://www.filefactory.com/file/1dop7yjxxpk7/MarkdownD-v3.1.0-linux-x64-install.tar.gz)
 2. Install the package through a GUI package manager by double clicking on the package file.
 3. MarkdownD should now be available to run through the launcher.
 
