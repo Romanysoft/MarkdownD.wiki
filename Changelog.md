@@ -5,7 +5,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 [MarkdownD 3.1](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-05-30
 
 * [Upgrade] Upgrade interface style
-* [Upgrade] Upgrade the KATEX component to V0.6.0. https://khan.github.io/KaTeX/
+* [Upgrade] Upgrade the KATEX component to V0.6.0.
 * [Upgrade] Upgrade components : Jquery upgrades to 1.12.4
 * [Upgrade] Upgrade components : utils.js upgraded
 * [Upgrade] CodeMirror upgraded to 5.15.2
