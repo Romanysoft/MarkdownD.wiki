@@ -1,4 +1,22 @@
 
+-----
+**[Version 3.2](http://romanysoft.github.io/MarkdownD/versions.html)** 
+
+* Markdown file sharing and tools
+* To solve the problem of shortage of temporary storage space. Too many files can lead to the location does not have the space.
+* Add more editor plug-in
+```javascript
+Tex: true / / whether open Tex (Latex), on KaTex function
+FlowChart: true / / whether open function flowChart
+Whether sequenceDiagram: true / / open sequenceDiagram function
+Toc: true / / whether to open the Table of contents
+Whether tocm: true / / Using/tocm auto create the Toc dropdown can menu
+, tocTitle: "/ /" whether to designate the Toc dropdown can menu BTN
+TocStartLevel: 1 / / specified Said the from H1 to create the Toc
+```
+
+
+
 ----- 
 **Version 3.1** _2016.05.28_
 * KATEX upgrade to Version 6.0
