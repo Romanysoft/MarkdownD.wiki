@@ -1,5 +1,23 @@
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
+---
+
+[MarkdownD 3.1](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-05-30
+
+* [Upgrade] Upgrade interface style
+* [Upgrade] Upgrade the KATEX component to V0.6.0. https://khan.github.io/KaTeX/
+* [Upgrade] Upgrade components : Jquery upgrades to 1.12.4
+* [Upgrade] Upgrade components : utils.js upgraded
+* [Upgrade] CodeMirror upgraded to 5.15.2
+* [Upgrade] code-block upgrade language configuration
+* [Upgrade] Optimize the Image plug-in
+* [Improvement] Mark the current Markdown document being edited
+* [Improvement] The workspace file listing, we canceled sorting by last editing time
+* [Improvement] Eidtormd.js added before function . For example: before loading , before the change, preview, before full screen 
+* [Improvement]In the editor’s work area, the title bar can realize fast switch the edit files.
+* [Improvement]Change the style of the setting
+* [Bug]Under the unwatch state , we also can preview, but without preview content. Solution: Before preview, open the live preview first , and then close.
+
 
 ---
 
