@@ -1,5 +1,15 @@
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
+
+---
+
+[MarkdownD 3.2](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-06-02
+
+* [Bugs] Fixed some bugs.
+* [Upgrade] Optimizing multilingual compatible mechanism
+* [Bugs] Fixed in MacOSX 10.6-10.10.5, interface loading error problem
+
+
 ---
 
 [MarkdownD 3.1](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-05-30
