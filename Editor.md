@@ -20,7 +20,7 @@ See：
 **Text Blod**
 ```
 
-[![](https://github.com/Romanysoft/MarkdownD/raw/master/images/help_editor_text_blod.gif)](www.romanysoft.com)
+[![](https://github.com/Romanysoft/MarkdownD/raw/master/images/help_editor_text_blod.gif)](http://romanysoft.github.io/MarkdownD/)
 
 
 
@@ -33,7 +33,19 @@ eg. ~~Text Strikethrough~~
 ~~Text Strikethrough~~
 ```
 
-[![](https://github.com/Romanysoft/MarkdownD/raw/master/images/help_editor_text_strikethrough.gif)](www.romanysoft.com)
+[![](https://github.com/Romanysoft/MarkdownD/raw/master/images/help_editor_text_strikethrough.gif)](http://romanysoft.github.io/MarkdownD/)
+
+
+------------
+
+###  2. **Text Italic**
+eg. *Italic*
+
+```markdown
+*Italic*
+```
+
+[![](https://github.com/Romanysoft/MarkdownD/raw/master/images/help_editor_text_italic.gif)](http://romanysoft.github.io/MarkdownD/)
 
 
 
