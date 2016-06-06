@@ -3,6 +3,8 @@
 **[Next Version](http://romanysoft.github.io/MarkdownD/versions.html)** 
 
 * [Bug][Version3.2 Editor-Table click Invalid](https://github.com/Romanysoft/MarkdownD/issues/2)
+* Must support mark
+* Must support insert
 * Markdown file sharing and tools
 * To solve the problem of shortage of temporary storage space. Too many files can lead to the location does not have the space.
 * Add more editor plug-in
