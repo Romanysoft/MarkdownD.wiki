@@ -14,7 +14,7 @@ See：
 ### Text formatting toolbar
 
 ------------
-###  1. **Text Blod**
+### **Text Blod**
 
 ```markdown
 **Text Blod**
@@ -26,7 +26,7 @@ See：
 
 ------------
 
-###  2. **Text Strikethrough**
+###  **Text Strikethrough**
 eg. ~~Text Strikethrough~~
 
 ```markdown
@@ -38,7 +38,7 @@ eg. ~~Text Strikethrough~~
 
 ------------
 
-###  2. **Text Italic**
+###  **Text Italic**
 eg. *Italic*
 
 ```markdown
@@ -49,7 +49,7 @@ eg. *Italic*
 
 ------------
 
-###  2. **Block quote**
+###  **Block quote**
 > http://romanysoft.github.io/MarkdownD/
 
 ```markdown
@@ -57,3 +57,60 @@ eg. *Italic*
 ```
 
 [![](https://github.com/Romanysoft/MarkdownD/raw/master/images/help_editor_block_quote.gif)](http://romanysoft.github.io/MarkdownD/)
+
+------------
+
+###  **Change Case**
+
+Hello Markdownd
+HELLO MARKDOWND
+hello markdownd
+
+```markdown
+Hello Markdownd
+HELLO MARKDOWND
+hello markdownd
+```
+
+[![](https://github.com/Romanysoft/MarkdownD/raw/master/images/help_editor_Changecase.gif)](http://romanysoft.github.io/MarkdownD/)
+
+
+------------
+
+###  **Heading**
+
+
+```markdown
+# Hello Markdownd
+## Hello Markdownd
+### Hello Markdownd
+#### Hello Markdownd
+##### Hello Markdownd
+###### Hello Markdownd
+```
+
+[![](https://github.com/Romanysoft/MarkdownD/raw/master/images/help_editor_hearding.gif)](http://romanysoft.github.io/MarkdownD/)
+
+
+------------
+
+###  **List**
+
+- Hello Markdownd
+- Hello Markdownd
+
+1. Hello Markdownd
+2. Hello Markdownd
+
+```markdown
+- Hello Markdownd
+- Hello Markdownd
+
+1. Hello Markdownd
+2. Hello Markdownd
+```
+
+[![](https://github.com/Romanysoft/MarkdownD/raw/master/images/help_editor_list.gif)](http://romanysoft.github.io/MarkdownD/)
+
+
+
