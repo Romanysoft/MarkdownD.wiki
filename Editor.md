@@ -8,7 +8,7 @@ In addition, there are a number of unique features in the markdownD user interfa
 
 See：
 >  "Markdown Tutorial"(http://www.markdowntutorial.com/)
-
+>  "basic-writing-and-formatting-syntax"(https://help.github.com/articles/basic-writing-and-formatting-syntax/)
 
 
 ### Text formatting toolbar
