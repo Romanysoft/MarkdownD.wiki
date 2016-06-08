@@ -8,7 +8,7 @@ In addition, there are a number of unique features in the markdownD user interfa
 
 ## 1. [Setting up MarkdownD](https://github.com/Romanysoft/MarkdownD/wiki/Setup)
 ## 2. [The Basics of MarkdownD](https://github.com/Romanysoft/MarkdownD/wiki/Basics)
-## 3. [The Editorof MarkdownD](https://github.com/Romanysoft/MarkdownD/wiki/Editor)
+## 3. [The Editor of MarkdownD](https://github.com/Romanysoft/MarkdownD/wiki/Editor)
 ## 4. [Changelog](https://github.com/Romanysoft/MarkdownD/wiki/Changelog)
 ## 5. [Roadmap](https://github.com/Romanysoft/MarkdownD/wiki/Roadmap)
 ## 6. [Issues](http://github.com/Romanysoft/MarkdownD/issues)
