@@ -3,6 +3,27 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[MarkdownD 3.3](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-06-12
+
+* [Bugs] Fixed [Editor-Table click invalid bug](https://github.com/Romanysoft/MarkdownD/issues/2 "Editor-Table click invalid")
+* [Upgrade] Support Mark
+[![](http://romanysoft.github.io/MarkdownD/images/changelog/3.3/editor_mark.gif)](www.romanysoft.com)
+* [Upgrade] Support Underline
+[![](http://romanysoft.github.io/MarkdownD/images/changelog/3.3/editor_underline.gif)](www.romanysoft.com)
+* [Upgrade] Support task list tool
+[![](http://romanysoft.github.io/MarkdownD/images/changelog/3.3/editor_incompletetask.gif)](www.romanysoft.com)
+[![](http://romanysoft.github.io/MarkdownD/images/changelog/3.3/editor_completetask.gif)](www.romanysoft.com)
+* [Upgrade] Support math tool
+[![](http://romanysoft.github.io/MarkdownD/images/changelog/3.3/editor_math.gif)](www.romanysoft.com)
+* [Upgrade] Support flowchart tool
+[![](http://romanysoft.github.io/MarkdownD/images/changelog/3.3/editor_flowchart.gif)](www.romanysoft.com)
+* [Upgrade] Support sequence Diagram tool
+[![](http://romanysoft.github.io/MarkdownD/images/changelog/3.3/editor_sequenceDiagram.gif)](www.romanysoft.com)
+
+
+
+---
+
 [MarkdownD 3.2](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-06-02
 
 * [Bugs] Fixed some bugs.
