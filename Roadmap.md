@@ -2,6 +2,14 @@
 -----
 **[Next Version](http://romanysoft.github.io/MarkdownD/versions.html)** 
 
+* [Bug] [empty table preview](https://github.com/Romanysoft/MarkdownD/issues/3)
+* [Bug] Markdown file associations
+* [Bug] Export as PDF。 see "Files","Workspace", "Settings"
+* [Improvement] When application exit, should be prompted to save the file.
+
+-----
+**[MarkdownD 3.3](http://romanysoft.github.io/MarkdownD/versions.html)** 
+
 * [Bug][Version3.2 Editor-Table click Invalid](https://github.com/Romanysoft/MarkdownD/issues/2)
 * Must support mark
 * Must support insert
