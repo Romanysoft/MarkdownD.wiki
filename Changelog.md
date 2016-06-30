@@ -3,6 +3,21 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[MarkdownD 3.4](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-06-30
+
+* Fixed: to the MarkdownD for windows version, it solved the problem when associated with .md file, the file can not be opened.
+* Fixed: it deals with the problem, When editing Markdown text, the table content displays incomplete issue for the preview part, if we use the table element. [empty table preview](https://github.com/Romanysoft/MarkdownD/issues/3)
+* Fixed: it solved the problem that when we export PDF files it has excess content
+* Fixed:  When quit the MarkdownD, unsaved local file without prompt to save.
+* Fixed: It deals with the issue that after one click of Common operation, it will become invalid.
+* Improved: When we export PDF file, it will prompt the user to select the Markdown preview text only or the current operation contents.
+* Improved: added a new feature, the editing Markdown file can be displayed in the File Manager
+* Improved: optimized Markdown resources’ kernel loads.
+* Improved: When you export a PDF file and the PDF file is being used by another program, it will pop-up error messages.
+* FIX: to MarkdownD for windows version, when save a PDF file or a local file, the file selection dialog the default prompts’ file name is invalid.
+
+---
+
 [MarkdownD 3.3](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-06-12
 
 * [Bugs] Fixed [Editor-Table click invalid bug](https://github.com/Romanysoft/MarkdownD/issues/2 "Editor-Table click invalid")
