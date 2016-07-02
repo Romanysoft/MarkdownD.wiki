@@ -2,6 +2,11 @@
 -----
 **[Next Version](http://romanysoft.github.io/MarkdownD/versions.html)** 
 
+* [Bug] After SaveAs，Navigation bar file list don't update
+
+-----
+**[MarkdownD 3.4](http://romanysoft.github.io/MarkdownD/versions.html)** 
+
 * [Bug] [empty table preview](https://github.com/Romanysoft/MarkdownD/issues/3)
 * [Bug] Markdown file associations
 * [Bug] Export as PDF。 see "Files","Workspace", "Settings"
