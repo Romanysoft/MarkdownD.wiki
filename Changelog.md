@@ -3,6 +3,14 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[MarkdownD 3.5](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-07-30
+
+* [Improvement] To optimize the way create markdown files.
+* [Improvement] File optimized scheduling.
+* [Bugs] Fix some bugs.
+
+---
+
 [MarkdownD 3.4](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-06-30
 
 * Fixed: to the MarkdownD for windows version, it solved the problem when associated with .md file, the file can not be opened.
