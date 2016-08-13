@@ -1,5 +1,17 @@
 Note: Every release includes bug fixes. In most cases, these are not included in the changelog.
 
+---
+
+[MarkdownD 3.6](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-08-12
+
+* [Improvement] optimizing the piracy check.
+* [Improvement] init launch width, heigth to [1366x768]
+* [Improvement] Set the markdown editor default theme is "colorforth".
+* [Improvement] Append new feature for repair the engine data is broken.
+* [Bug] After installed, someone can't launch.
+* [Bug] On Windows 10, close the MarkdownD application window, no effect.
+* [Bug] Fixed drop files to MarkdownD workspace.
+* [Bug] Fixed the hardware acceleration problems. [Disable]
 
 ---
 
