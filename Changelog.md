@@ -5,7 +5,7 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 [MarkdownD 3.6](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-08-12
 
 * [Improvement] optimizing the piracy check.
-* [Improvement] init launch width, heigth to [1366x768]
+* [Improvement] init launch width, height to [1366x768]
 * [Improvement] Set the markdown editor default theme is "colorforth".
 * [Improvement] Append new feature for repair the engine data is broken.
 * [Bug] After installed, someone can't launch.
