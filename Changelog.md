@@ -2,6 +2,15 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[MarkdownD 3.7.1](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-11-07
+
+* [Improvement] Re compile for macOS 10.12.1
+* [Bug] Fixed some bugs.
+
+
+---
+
+
 [MarkdownD 3.6](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-08-12
 
 * [Improvement] optimizing the piracy check.
