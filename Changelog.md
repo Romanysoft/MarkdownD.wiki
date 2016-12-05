@@ -2,6 +2,16 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[MarkdownD 3.7.2](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-12-05
+
+* [Improvement] New Feature， support export to html file.
+* [Bug] Fixed cache bugs.
+* [Bug] Fixed restore bugs.
+* [Bug] Fixed autosave bugs.
+* [Bug] Fixed new/open/save/ file bugs.
+
+---
+
 [MarkdownD 3.7.1](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-11-07
 
 * [Improvement] Re compile for macOS 10.12.1
