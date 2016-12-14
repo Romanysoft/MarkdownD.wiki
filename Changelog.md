@@ -2,6 +2,13 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[MarkdownD 3.7.3](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-12-14
+
+* [Bug] Fixed emojis could not display.
+* [Bug} Fixed some core bugs.
+
+---
+
 [MarkdownD 3.7.2](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-12-05
 
 * [Improvement] New Feature， support export to html file.
