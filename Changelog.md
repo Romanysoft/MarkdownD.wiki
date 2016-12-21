@@ -2,6 +2,12 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[MarkdownD 3.7.4](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-12-21
+
+* [Bug] Fixed some code bugs.
+* [Bug} Fixed Mac Version, can't run on MacOSX 10.10.5
+
+---
 [MarkdownD 3.7.3](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-12-14
 
 * [Bug] Fixed emojis could not display.
