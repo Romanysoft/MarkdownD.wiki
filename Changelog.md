@@ -2,6 +2,12 @@ Note: Every release includes bug fixes. In most cases, these are not included in
 
 ---
 
+[MarkdownD 3.7.5](http://romanysoft.github.io/MarkdownD/versions.html#) - 2017-01-19
+
+* [Bug] Fixed some code bugs.
+
+---
+
 [MarkdownD 3.7.4](http://romanysoft.github.io/MarkdownD/versions.html#) - 2016-12-21
 
 * [Bug] Fixed some code bugs.
